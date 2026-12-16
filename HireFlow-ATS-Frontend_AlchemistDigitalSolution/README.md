@@ -4,8 +4,8 @@ HireFlow is a responsive, multi-tenant Applicant Tracking System (ATS) and self-
 
 ## Live Demo & Repository
 
-- **Repository:** `https://github.com/your-org/HireFlow-ATS-Frontend_AlchemistDigitalSolution`
-- **Live Deployment:** `https://hireflow-ats-alchemist.vercel.app` (Deploy directly to Vercel or Netlify)
+- **Repository:** `https://github.com/iramjaved44/HireFlow-ATS-Frontend_AlchemistDigitalSolution`
+- **Live Deployment:** `https://hireflow-ats-frontendalchemistdigit.vercel.app` (Deploy directly to Vercel or Netlify)
 
 ## Core Features
 
