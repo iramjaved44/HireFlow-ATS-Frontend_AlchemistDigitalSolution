@@ -37,6 +37,10 @@ HireFlow is a responsive, multi-tenant Applicant Tracking System (ATS) and self-
  ![Interview Scheduler](docs/screenshots/scheduler.png)— Interviewer Availability Manager & Candidate Booking Page
  ![Analytics Dashboard](docs/screenshots/analytics.png) — Hiring Analytics & Conversion Funnel
 
+## Note on Resume Upload (Mock Mode)
+
+Resume upload is implemented with full client-side validation (PDF/DOCX only, max 5 MB) and upload progress + verified state. In Mock Mode (VITE_USE_MOCK=true), there is no real backend, so the file metadata (file name, size, type) is stored with the application. In production, the same form submits via FormData to POST /api/applications for real backend storage and preview/download.
+
 ## Environment Setup
 
 Copy `.env.example` to `.env` and configure your API connection:
