@@ -32,15 +32,19 @@ HireFlow is a responsive, multi-tenant Applicant Tracking System (ATS) and self-
 ## Screenshots
 
 ### Career Portal
+Public Career Portal where candidates can browse jobs and apply.
 ![Career Portal](career-portal.png)
 
 ### Kanban Board
+Recruiter Drag-and-Drop Pipeline to move candidates from one stage to another.
 ![Kanban Board](kanban.png)
 
 ### Interview Scheduler
+Interviewer Availability and Candidate Self-Service Interview Booking.
 ![Interview Scheduler](scheduler.png)
 
 ### Analytics Dashboard
+Complete hiring report, Conversion Funnel and today's interviews.
 ![Analytics Dashboard](analytics.png)
 
 ## Note on Resume Upload (Mock Mode)
