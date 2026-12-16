@@ -31,11 +31,11 @@ HireFlow is a responsive, multi-tenant Applicant Tracking System (ATS) and self-
 
 ## Screenshots
 
-> Add rendered screenshots to `docs/screenshots/` after running `npm run dev`:
-> - `docs/screenshots/career-portal.png` — Public Career Portal & Application Drawer
-> - `docs/screenshots/kanban-board.png` — Drag-and-Drop Hiring Pipeline & Candidate Scorecard Drawer
-> - `docs/screenshots/interview-scheduler.png` — Interviewer Availability Manager & Candidate Booking Page
-> - `docs/screenshots/analytics-dashboard.png` — Hiring Analytics & Conversion Funnel
+> Add rendered screenshots to `docs/screenshots/` after running `npm run dev
+ ![Career Portal](docs/screenshots/career-portal.png)— Public Career Portal & Application Drawer
+ ![Kanban Board](docs/screenshots/kanban.png) — Drag-and-Drop Hiring Pipeline & Candidate Scorecard Drawer
+ ![Interview Scheduler](docs/screenshots/scheduler.png)— Interviewer Availability Manager & Candidate Booking Page
+ ![Analytics Dashboard](docs/screenshots/analytics.png) — Hiring Analytics & Conversion Funnel
 
 ## Environment Setup
 
